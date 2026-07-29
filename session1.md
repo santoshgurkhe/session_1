@@ -420,4 +420,13 @@ ls -l | grep ".txt"
 | `cat access.log \| grep "404"` | Finds all 404 errors from a log file. |
 
 <br>
+# References
+
+- Youtube: https://www.youtube.com/watch?v=I4EWvMFj37g
+- ChatGPT (OpenAI): https://chat.openai.com
+  - Used for understanding Bash concepts, command explanations, and presentation preparation.
+- Some intresting commands: https://itsfoss.com/funny-linux-commands/
+
+
+<br>
 <img width="786" height="235" alt="Screenshot From 2026-07-30 00-16-26" src="https://github.com/user-attachments/assets/75d88643-c25e-471b-875e-fd1acc2b53b9" />
