@@ -10,6 +10,7 @@ Bash is a command-line shell used in Linux and Unix systems to execute commands,
 
 
 ### Real-World Use
+
 - Running Linux commands
 - Writing shell scripts
 - Automating repetitive tasks
@@ -419,4 +420,4 @@ ls -l | grep ".txt"
 | `cat access.log \| grep "404"` | Finds all 404 errors from a log file. |
 
 <br>
-<img width="600" height="235" alt="Screenshot From 2026-07-30 00-08-39" src="https://github.com/user-attachments/assets/337edffa-571c-4d61-8212-07c494683e3b" />
+<img width="786" height="235" alt="Screenshot From 2026-07-30 00-16-26" src="https://github.com/user-attachments/assets/75d88643-c25e-471b-875e-fd1acc2b53b9" />
