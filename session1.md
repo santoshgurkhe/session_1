@@ -1,9 +1,12 @@
 # What is Bash?
 
+
 ### Meaning
 **Bash** stands for **Bourne Again Shell**.
 
-### Definition
+![Alternative Text](Bash.png)
+
+<!-- ### Definition
 Bash is a command-line shell used in Linux and Unix systems to execute commands, manage files, and automate tasks using scripts.
 
 
@@ -13,11 +16,11 @@ Bash is a command-line shell used in Linux and Unix systems to execute commands,
 - Automating repetitive tasks
 - Managing servers
 
+<br> -->
 <br>
 
 # Bash Related Commands
 
-<br>
 
 # 1. xargs
 
