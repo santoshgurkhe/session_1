@@ -1,6 +1,5 @@
 # What is Bash?
 
-
 ### Meaning
 **Bash** stands for **Bourne Again Shell**.
 
@@ -418,3 +417,6 @@ ls -l | grep ".txt"
 | `ls \| wc -l` | Counts the number of files in a directory. |
 | `sort names.txt \| uniq` | Sorts data and removes duplicate lines. |
 | `cat access.log \| grep "404"` | Finds all 404 errors from a log file. |
+
+<br>
+<img width="600" height="235" alt="Screenshot From 2026-07-30 00-08-39" src="https://github.com/user-attachments/assets/337edffa-571c-4d61-8212-07c494683e3b" />
